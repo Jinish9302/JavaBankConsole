@@ -1,10 +1,9 @@
 package dev.jtriv9302.jbc;
 
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
+import dev.jtriv9302.jbc.console.ConsoleEntryPoint;
+
 public class Main {
-    static void main() {
-        //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-        // to see how IntelliJ IDEA suggests fixing it.
+    public static void main(String[] args) {
+        ConsoleEntryPoint.start();
     }
 }
