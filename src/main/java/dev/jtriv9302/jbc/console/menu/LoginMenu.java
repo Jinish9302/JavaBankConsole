@@ -12,6 +12,7 @@ public class LoginMenu extends Menu {
     }
 
     private LoginMenu() {
+
         this.addMenuItem(new ExitMenuItem());
     }
 

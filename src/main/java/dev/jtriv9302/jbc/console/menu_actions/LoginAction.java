@@ -1,12 +1,14 @@
 package dev.jtriv9302.jbc.console.menu_actions;
 
 import dev.jtriv9302.jbc.console.menu.LoginMenu;
+import dev.jtriv9302.jbc.console.menu.MainMenu;
 import dev.jtriv9302.jbc.console.menu.Menu;
+
+import java.util.Scanner;
 
 public class LoginAction implements Action {
     private static LoginAction instance;
-    private LoginAction() {
-    }
+    private LoginAction() {}
     public static LoginAction getInstance() {
         if (instance == null) {
             instance = new LoginAction();
@@ -15,6 +17,9 @@ public class LoginAction implements Action {
     }
     @Override
     public Menu action() {
-        return LoginMenu.getInstance();
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter username: ");
+        String username = sc.nextLine();
+        return MainMenu.getInstance();
     }
 }
